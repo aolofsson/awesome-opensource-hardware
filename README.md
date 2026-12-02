@@ -1100,6 +1100,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 # Other Awesome Lists
 
+* [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
+  * Bilingual guide to robotics hardware, components, software and datasets
 * [ben-marshall](https://github.com/ben-marshall/awesome-open-hardware-verification)
   * Hardware verification
 * [computer-engineering-resources](https://github.com/rajesh-s/computer-engineering-resources)

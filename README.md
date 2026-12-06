@@ -928,6 +928,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Simple 64-bit RISC-V multicore processor
 * [neorv32](https://github.com/stnolting/neorv32)
   * Customizable and highly extensible MCU-class 32-bit RISC-V (VHDL)
+* [onion-soc](https://github.com/oniondas/Onion-SOC)
+  * RV32IM microcontroller SoC with caches, DMA, JTAG debug and packed SIMD, runs on Artix-7
 * [openxiangshan](https://github.com/OpenXiangShan/XiangShan)
   * Open-source high-performance RISC-V processor
 * [picorv32](https://github.com/YosysHQ/picorv32)

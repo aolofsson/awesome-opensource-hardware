@@ -918,6 +918,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Configurable RISC-V Processor for RISC-V System-on-Chip Design textbook.
 * [ibex](https://github.com/lowRISC/ibex)
   * Small 32 bit RISC-V CPU core
+* [insper-riscv](https://github.com/insper-riscv/Insper-RISC-V)
+  * Modular 32-bit RISC-V SoC and CPU core, RV32I or RV32E (VHDL)
 * [lizard](https://github.com/cornell-brg/lizard)
   * Cornell modular RV64IM Out-of-Order Processor Built with PyMTL
 * [microwatt](https://github.com/antonblanchard/microwatt)

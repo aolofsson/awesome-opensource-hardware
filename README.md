@@ -820,7 +820,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Collection of KiCad components
 * [parallella-hw](https://github.com/parallella/parallella-hw)
   * Collection of open source boards from Adapteva
-
+ * [stm32-smart-water-quality-monitor](https://github.com/Thanksgiver233/stm32-smart-water-quality-monitor)
+*   STM32F103 + ESP8266 4-parameter water quality monitor (temperature/turbidity/pH/TDS) with EasyEDA PCB, Keil firmware and bench-test data (MIT).
+  
 ## Connectivity
 * [bsg_ddr3_io](https://github.com/bespoke-silicon-group/bsg_ddr3_io)
   * BaseJump DDR3 I/O Design

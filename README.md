@@ -345,6 +345,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 ## Board Design
 * [boardview](https://github.com/whitequark/kicad-boardview)
   * Reads KiCAD PCB layout files and writes ASCII Boardview files
+* [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor)
+  * One of the most popular AI-native PCB design (EDA) packages due to its harness made for enterprise and professionals, while keeping the same core tools as the big EDA packages. Open source (AGPL-3.0); opens KiCad, Altium and EAGLE designs.
 * [cuflow](https://github.com/jamesbowman/cuflow)
   * Experimental procedural PCB layout program
 * [datasheet-scrubber](https://github.com/idea-fasoc/datasheet-scrubber)

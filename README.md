@@ -326,6 +326,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 * [bringup-bench](https://github.com/toddmaustin/bringup-bench)
   * Collection of minimal programs useful for system bringup
 * [bsg_pipeclean_suite](https://github.com/bespoke-silicon-group/bsg_pipeclean_suite)
+* [Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict)
+  * Open pre-silicon test-chip pilot and paired-layout benchmark testing whether circuit optimization rankings survive physical layout
   * Collection of designs used to stress test new CAD flows
 * [corescore](https://github.com/olofk/corescore)
   * Benchmark for FPGAs and their synthesis/P&R tools

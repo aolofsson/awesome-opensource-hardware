@@ -353,6 +353,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * 3D parametric CAD system
 * [freerouting](https://github.com/freerouting/freerouting)
   * PCB auto-router
+* [kelvin](https://github.com/hridaya423/kelvin)
+  * Open-source (GPL-3.0) PCB design suite rewritten in Rust, compatible with KiCad 10 projects, with a single GPU window, built-in native autorouter, and optional MCP server
 * [kicad](https://github.com/KiCad/kicad-source-mirror)
   * Board design framework
 * [kicad-skip](https://github.com/psychogenic/kicad-skip)

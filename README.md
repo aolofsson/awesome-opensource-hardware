@@ -702,6 +702,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Symmetric block cipher AES (Advanced Encryption Standard)
 * [ara](https://github.com/pulp-platform/ara)
   * Vector Unit, compatible with the RISC-V Vector Extension
+* [arvern-belenos](https://github.com/Arvern-Silicon/arvern-belenos)
+  * AHB-Lite frame-buffer graphics controller with a parameterizable 2D GPU, in Verilog
 * [bfg](https://github.com/growly/bfg)
   * Compiler for Reduced-Complexity Reconfigurable Fabrics
 * [bismp](https://github.com/EECS-NTNU/bismo/)
@@ -896,6 +898,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * A2I POWER processor core RTL (VHDL)
 * [ara](https://github.com/pulp-platform/ara)
   * 64-bit Vector unit coprocessor to Ccva6
+* [arvern](https://github.com/Arvern-Silicon/arvern)
+  * Configurable RV32I/E + M/B/C RISC-V MCU core in Verilog-2001 with AHB-Lite, Debug 1.0 and PMP
 * [black-parrot](https://github.com/black-parrot/black-parrot)
   * Linux-capable RISC-V multicore
 * [cfu-playground](https://github.com/google/CFU-Playground/)
@@ -956,6 +960,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Open-source FPGA research and prototyping framework
 
 ## Libraries
+* [arvern-ips](https://github.com/Arvern-Silicon/arvern-ips)
+  * AHB-Lite/APB IP library in Verilog-2001 (interconnect, SDRAM controller, caches, peripherals)
 * [async_fifo](https://github.com/dpretet/async_fifo)
   * Dual clock asynchronous FIFO
 * [basejump_stl](https://github.com/bespoke-silicon-group/basejump_stl)
@@ -1008,14 +1014,16 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Synthesizable memory generator
 
 ## Systems
-* [caliptra](https://github.com/chipsalliance/caliptra)
-  * Caliptra Root of Trust Architecture
-* [caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl)
-  * Caliptra Root of Trust (RTL)
+* [arvern-soc](https://github.com/Arvern-Silicon/arvern-soc)
+  * Example RISC-V SoCs for FPGA and ASIC, including a Tang Console 138K system that runs Doom
 * [beagle_sdr_gps](https://github.com/jks-prv/Beagle_SDR_GPS)
   * KiwiSDR: BeagleBone web-accessible GPS/SDR
 * [bsg_manycore](https://github.com/bespoke-silicon-group/bsg_manycore)
   * Tile based architecture designed for efficiency & scalability
+* [caliptra](https://github.com/chipsalliance/caliptra)
+  * Caliptra Root of Trust Architecture
+* [caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl)
+  * Caliptra Root of Trust (RTL)
 * [cep](https://github.com/CommonEvaluationPlatform/CEP)
   * RISC-V based Common Evaluation Platform (CEP)
 * [esp](https://github.com/sld-columbia/esp)

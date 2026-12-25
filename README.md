@@ -1093,6 +1093,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * EE272A Design Projects in VLSI Systems I
 * [stanford-ee272b](https://priyanka-raina.github.io/ee272b-spring2021)
   * EE272B Design Projects in VLSI Systems II
+* [chipxpert-tutorials](https://chipxpert.in/tutorials/verilog/)
+  * Free Verilog, SystemVerilog, UVM and digital-design tutorials with runnable, simulator-verified code examples
 
 ## FPGA Design
 

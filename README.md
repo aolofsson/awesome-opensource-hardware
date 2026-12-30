@@ -316,6 +316,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Complete RTL2GDS platform
 * [phidl](https://github.com/amccaugh/phidl)
   * Python GDS layout and CAD geometry creation
+* [picoupon](https://github.com/luyan3/picoupon)
+  * Generates GDSII microring test layouts and reads back device IDs and port coordinates into a CSV file.
 
 
 # Design and Verification Tools

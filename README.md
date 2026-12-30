@@ -532,6 +532,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Digital logic design tool and simulator
 * [lwtr4sc](https://github.com/Minres/LWTR4SC)
   * Transaction recording for SystemC
+* [lvdsim](https://github.com/giorgiodelmondo/lvdSim)
+  * VHDL and Verilog simulator with waveform GUI and debugger, based on nvc
 * [ngspice](http://ngspice.sourceforge.net/)
   * Spice simulator
 * [noxim](https://github.com/davidepatti/noxim)

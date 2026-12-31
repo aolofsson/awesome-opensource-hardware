@@ -345,6 +345,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 ## Board Design
 * [boardview](https://github.com/whitequark/kicad-boardview)
   * Reads KiCAD PCB layout files and writes ASCII Boardview files
+* [coppercraft](https://github.com/Impedance-Works/CopperCraft)
+  * PCB editor for complex boards, with schematics, routing, rule checks, 3D and fab files (open alpha)
 * [cuflow](https://github.com/jamesbowman/cuflow)
   * Experimental procedural PCB layout program
 * [datasheet-scrubber](https://github.com/idea-fasoc/datasheet-scrubber)

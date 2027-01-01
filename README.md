@@ -828,6 +828,8 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * DDR3 memory controller in Verilog for various FPGAs
 * [ctucanfd_ip_core](https://gitlab.fel.cvut.cz/canbus/ctucanfd_ip_core)
   * CAN with Flexible Data-rate
+* [fpgacapZero](https://github.com/lcapossio/fpgacapZero)
+  * Vendor-agnostic embedded FPGA logic analyzer, virtual I/O and JTAG-to-AXI bridge (Verilog and VHDL)
 * [hdmi](https://github.com/hdl-util/hdmi)
   * Send video/audio over HDMI on an FPGA
 * [i2c](https://github.com/hdl-util/i2c)
